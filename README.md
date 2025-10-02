@@ -20,7 +20,7 @@ The goal of this project is to:
 
 ---
 
-## 🔨 What I Did  
+## 🔨 Process Overview 
 1. **Data Cleaning & Preparation**  
    - Cleaned missing values in pricing and availability columns.  
    - Engineered new features such as **day of week**, **seasonality**, and **average daily rate (ADR)**.  
@@ -49,17 +49,7 @@ The goal of this project is to:
 - **Pricing**: Premium listings closer to NYC/Downtown remain in high demand even at higher rates.  
 - **Model Results**:  
   - **Logistic Regression**: Provided baseline interpretability, showing which features most influenced demand.  
-  - **Random Forest**: Outperformed Logistic Regression in predictive accuracy and recall, making it more effective for classification.  
-
----
-
-## 📊 Notebook Workflow  
-1. Data Acquisition & Cleaning  
-2. Exploratory Data Analysis (EDA)  
-3. Feature Engineering  
-4. Model Building – Logistic Regression & Random Forest  
-5. Model Evaluation (accuracy, precision, recall, F1-score)  
-6. Insights & Recommendations  
+  - **Random Forest**: Outperformed Logistic Regression in predictive accuracy and recall, making it more effective for classification.   
 
 ---
 
@@ -70,6 +60,5 @@ The goal of this project is to:
 - **Scikit-learn** – Machine learning models & evaluation.  
 - **Jupyter Notebook** – Interactive workflow.  
 
----
 
 
